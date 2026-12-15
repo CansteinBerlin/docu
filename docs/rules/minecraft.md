@@ -15,7 +15,7 @@
     6. Ein absichtliches Austricksen des PVP-Systems und des Regelwerks ist verboten und wird bestraft.
     7. Bei Verstoß gegen die PVP-Regeln (und nachfolgender Beschwerde des angegriffenen Spielers beim Support) können ohne Vorwarnungen Konsequenzen folgen.
 5. Fallen:
-    1. Fallen müssen sich innerhalb einer Region befinden, bei welcher nach Einstellung durch das Supportteam bei Betreten auf die besondere Gefahr dieser Falle hingewiesen wird. Fallen, die durch das Versenden von `/tpa` bzw. `/tpahere` funktionieren, sind verboten.
+    1. Fallen müssen sich innerhalb einer Region befinden, bei welcher nach Einstellung durch das Supportteam bei Betreten auf die besondere Gefahr dieser Falle hingewiesen wird. Fallen, die durch das Versenden von `/tpa` bzw. `/tpahere` funktionieren, sind verboten. Durch Fallen dürfen keine Items geklaut werden.
 6. Gräber:
     1. Das Einbauen von Gräbern oder das Hindern am Leeren von Gräbern ist verboten.
 7. Regionen:
@@ -36,6 +36,8 @@
     4. Eine Rolle im Role-Play ermächtigt nicht zum Brechen der Serverregeln.
 11. Warps:
     1. Für große öffentliche Plätze (inkl. öffentliche Farmen) können beim Support Warp-Punkte beantragt werden. Diese Warps hängen dann am SV-Spawn aus und sind für alle via `/warp <Warp-Name>` erreichbar.
+12. Afk
+    1. Afk stehen ist grundsätzlich erlaubt, solange die Afk Zeit nicht die reale Spielzeit der spielenden Person übersteigt, inklusive aller ihrer Zweitaccounts.
 
 ## §2 Kreativ
 1. Auf dem Kreativ-Server ist zuerst der*die Besitzer*in einer Parzelle für den Inhalt verantwortlich. Regelwidrige Bauten der Mitbenutzer*innen sind zu entfernen und die Verantwortlichen zur Not dem Team zu melden.
