@@ -18,6 +18,7 @@
 8. Systemfehler dürfen nicht ausgenutzt ("Bug-Using") werden und müssen einem Teammitglied mitgeteilt werden. Ausgenommen sind bekannte Minecraft Vanilla Bugs, die allgemein akzeptiert werden.
 9. DDoS-Angriffe sind strafbar und werden strafrechtlich verfolgt.
 10. Fremdwerbung jeglicher Art ist untersagt (ungefragtes Senden von Discord-Links etc.), hiervon ausgenommen sind im Vorhinein vereinbarte Partnerschaften zwischen uns und dem Partner.
+11. Wir behalten uns vor Spielende zu bannen, die aus unserer Sicht nicht zur Community passen oder diese stören, auch wenn sie nicht konkret gegen eine Regel verstoßen haben.
 
 ## §3 Private Daten
 1. Private Daten wie Telefonnummern, Adressen, Passwörter und ähnliches dürfen nicht öffentlich ausgetauscht werden.
@@ -34,4 +35,4 @@
 1. Wir behalten uns vor, jederzeit und ohne Vorankündigung Änderungen an diesen Regeln vorzunehmen.
 2. Über Regeländerungen wird im Discord-Server in einer der Neuigkeits-Kanäle informiert.
 
-_Zuletzt inhaltlich geändert am: 08.01.2025_
+_Zuletzt inhaltlich geändert am: 28.11.2026_

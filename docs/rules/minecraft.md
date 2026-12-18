@@ -15,7 +15,7 @@
     6. Ein absichtliches Austricksen des PVP-Systems und des Regelwerks ist verboten und wird bestraft.
     7. Bei Verstoß gegen die PVP-Regeln (und nachfolgender Beschwerde des angegriffenen Spielers beim Support) können ohne Vorwarnungen Konsequenzen folgen.
 5. Fallen:
-    1. Fallen müssen sich innerhalb einer Region befinden, bei welcher nach Einstellung durch das Supportteam bei Betreten auf die besondere Gefahr dieser Falle hingewiesen wird. Fallen, die durch das Versenden von `/tpa` bzw. `/tpahere` funktionieren, sind verboten.
+    1. Fallen müssen sich innerhalb einer Region befinden, bei welcher nach Einstellung durch das Supportteam bei Betreten auf die besondere Gefahr dieser Falle hingewiesen wird. Fallen, die durch das Versenden von `/tpa` bzw. `/tpahere` funktionieren, sind verboten. Durch Fallen dürfen keine Items geklaut werden.
 6. Gräber:
     1. Das Einbauen von Gräbern oder das Hindern am Leeren von Gräbern ist verboten.
 7. Regionen:
@@ -27,24 +27,23 @@
 9. Farmen:
     1. In der Oberwelt der Bau-Welten darf eine größere Farm (ab ca. einem Durchmesser von 50 Blöcken) nur bestehen, wenn sie außerhalb der Koordinaten `X = 3.000 bis -3.000` und `Y = 3.000 bis -3.000` liegt, nicht sichtbar ist (z.B. unterirdisch), eingebaut bzw. verschönert wurde oder sich im Bereich des Ozeans befindet.
 10. Role-Play:
-    1. Auf dem Survival-Server (normaler Modus, nicht SkyBlock) gibt es ein optionales Role-Play System, dass für die Teilnehmer einer "Allianz" (Guilde) innerhalb einer Allianz-Region kompetitive Spielweisen erlaubt und Ausnahmen für die oben genannten Regeln gewährt.
-    2. Um am Role-Play teilzunehmen, muss man Teil einer registrierten Allianz sein.
-    3. Alle registrierten Allianzen hängen am Spawn des Survival-Servers mit einem direkten Support-Ansprechpartner und der aktuellen Mitglieder-Liste aus.
-    4. Beantragung einer Allianz:
-        1. Eine Allianz muss mindestens zwei Mitglieder haben.
-        2. Zu Beginn ist eine Beantragung der Allianz beim Team in Form eines Support-Tickets mit Allianzname, Anführer / Leitung und Anzahl der Mitglieder notwendig.
-    5. Allianz-Region:
-        1. Die Allianz-Region ist eine vom Support angelegte Region, die zur Allianz gehört. Nur in dieser ist (kompetitives) Role-Play erlaubt.
-        2. Es muss beim Beitritt der Region darauf hingewiesen werden, dass dies eine Allianz-Region ist (meist mit der "greeting" Flag).
-    6. Ziel des Role-Play Systems ist der langfristige Spielspaß aller Parteien.
+    1. Auf dem Survival-Server (normaler Modus, nicht SkyBlock) gibt es optionales Role-Play, dass für die Teilnehmer einer "Allianz" (Guilde) innerhalb einer Allianz-Region Rollenspiele erlaubt.
+    2. Allianz-Region:
+        1. Jede Allianz muss eine Allianz Region besitzen, welche vom Support angelegt und gesichert wird.
+        2. Nur in dieser ist Role-Play erlaubt.
+        3. Es muss beim Beitritt der Region darauf hingewiesen werden, dass dies eine Allianz-Region ist (meist mit einer Nachricht im Chat).
+    3. Role Play darf nicht den Spielspaß von anderen beeinträchtigen.
+    4. Eine Rolle im Role-Play ermächtigt nicht zum Brechen der Serverregeln.
 11. Warps:
     1. Für große öffentliche Plätze (inkl. öffentliche Farmen) können beim Support Warp-Punkte beantragt werden. Diese Warps hängen dann am SV-Spawn aus und sind für alle via `/warp <Warp-Name>` erreichbar.
+12. Afk
+    1. Afk stehen ist grundsätzlich erlaubt, solange die Afk Zeit nicht die reale Spielzeit der spielenden Person übersteigt, inklusive aller ihrer Zweitaccounts.
 
 ## §2 Kreativ
 1. Auf dem Kreativ-Server ist zuerst der*die Besitzer*in einer Parzelle für den Inhalt verantwortlich. Regelwidrige Bauten der Mitbenutzer*innen sind zu entfernen und die Verantwortlichen zur Not dem Team zu melden.
 
 ## §3 Modifikationen
-1. Jeglicher Gebrauch von Cheats, Hacks oder Hackclients ist untersagt.
+1. Jeglicher Gebrauch von Cheats, Hacks, KI oder Hackclients ist untersagt.
 2. Jegliche Mods, die einen größeren Spielvorteil gegenüber anderen Spieler*innen ermöglichen, sind verboten. Ausgenommen davon sind: Freecam, Autoklicker, Minimap und Leistungs- sowie Grafikverbesserungen.
     1. Freecam: Die Freecam darf nicht eine Erweiterung der Person sein. Die Freecam darf z.B. nicht Knöpfe, Türen etc. verwenden können. Ebenfalls sind Freecams mit X-Ray untersagt.
 3. Frage im Zweifel ein Teammitglied.
@@ -63,4 +62,4 @@
 2. Wir behalten uns das Recht vor, Aufnahmen in Bild und Ton von Bauten auf dem Server zu produzieren und Konzepte zu 
    übernehmen. Im Falle des Ausstellens werden Erbauer:innen erwähnt. Das Original bleibt dabei unverändert.
 
-_Zuletzt inhaltlich geändert am: 03.03.2026_
+_Zuletzt inhaltlich geändert am: 28.11.2026_
